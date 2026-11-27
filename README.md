@@ -10,7 +10,9 @@
 [![Security](https://img.shields.io/badge/Security-Deterministic_Enforcement-238636?style=for-the-badge)](#latest-verified-research-milestone)
 [![Status](https://img.shields.io/badge/Status-Research_Prototype-D29922?style=for-the-badge)](#current-research-challenge)
 
-### Designing Systems Where AI Cannot Authorize Its Own Execution.
+### Researching Systems Where AI Cannot Authorize Its Own Execution.
+
+**[Digital Qareen — Public Research Repository](https://github.com/abdalrahman-alakhras/digital-qareen-research) · [Official research release v0.1.0-research](https://github.com/abdalrahman-alakhras/digital-qareen-research/releases/tag/v0.1.0-research)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/𝐀𝐁𝐃𝐀𝐋𝐑𝐀𝐇𝐌𝐀𝐍-𝐀𝐋𝐀𝐊𝐇𝐑𝐀𝐒-5b4085420)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cme2841991@gmail.com)
@@ -53,28 +55,9 @@ The objective is to investigate how autonomous AI systems can operate within ind
 
 ### Conceptual Architecture
 
-```mermaid
-flowchart TD
-    A[AI Intelligence] --> B[Proposed Intent]
-    B --> C[Independent Policy Gate]
-    C -->|Authorized| D[Execution Infrastructure]
-    C -->|Denied| E[Fail-Closed Boundary]
-    D --> F[Auditable Evidence Records]
-    E --> F
-    F -.-> G[Independent Verification]
+[![Digital Qareen target conceptual architecture; published DQ-D2-V2 evidence is separate](https://raw.githubusercontent.com/abdalrahman-alakhras/digital-qareen-research/31a8c448950255f4eacc8a72c4feaa740974e2a8/architecture.svg)](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/architecture.svg)
 
-    classDef intelligence fill:#183B61,stroke:#58A6FF,color:#FFFFFF
-    classDef security fill:#164438,stroke:#3FB950,color:#FFFFFF
-    classDef denied fill:#542626,stroke:#F85149,color:#FFFFFF
-    classDef evidence fill:#24334D,stroke:#79C0FF,color:#FFFFFF
-
-    class A,B intelligence
-    class C,D security
-    class E denied
-    class F,G evidence
-```
-
-*Conceptual research architecture. Independent verification and production readiness remain open.*
+*Target conceptual research architecture, not an operational guarantee. The published DQ-D2-V2 evidence addresses a narrower metadata-integrity problem. Independent full reproduction and production readiness remain open.*
 
 ### Research Focus
 
@@ -93,13 +76,40 @@ flowchart TD
 
 ## Latest Verified Research Milestone
 
+### DQ-D2-V2 — Public Research Evidence Release
+
+**Engineering Log #12 | November 2026 | [v0.1.0-research](https://github.com/abdalrahman-alakhras/digital-qareen-research/releases/tag/v0.1.0-research)**
+
+Digital Qareen now has a standalone public research repository for technical examination of scoped metadata-integrity evidence. The release is a research pre-release, not the complete framework or a production security product.
+
+| Recorded evidence | Scope |
+| --- | --- |
+| Original diagnostic artifacts | 9 |
+| Files in the fixed release | 12 |
+| Synthetic acceptance methods | 20/20 passed; 6 reported passing subtests |
+| Targeted regression methods | 3/3 passed; 19 reported passing subtests |
+| Recorded environment | Linux, CPython 3.13.5 |
+| Native Windows T10 | NOT_RUN |
+| Full independent experimental reproduction | NOT_ESTABLISHED |
+| Operational security certification | NOT_ESTABLISHED |
+
+The recorded suites exercised selected AST projections with synthetic observations, not full operational execution. Subtests are not independent runs. The public reference commit is `0867c28a807a96b8e65a2900903dc213cfb91e2a`; the private canonical development history is not transferred.
+
+**Explore the evidence:** [Research repository](https://github.com/abdalrahman-alakhras/digital-qareen-research) · [Integrity verification](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/VERIFICATION.md) · [Reproducibility boundaries](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/REPRODUCIBILITY.md) · [Research roadmap](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/ROADMAP.md) · [Citation](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/CITATION.cff)
+
+The integrity guide enables byte-level verification against fixed public pins, not independent validation of the security claims. See the repository's rights notice before use.
+
+---
+
+## Earlier Local Research Milestone
+
 ### F1C — Relational Recovery Fence
 
 **Engineering Log #07**
 
 > A New Lease Must Never Erase Execution History.
 
-The latest research milestone investigates how ordinary recovery mechanisms interact with unresolved historical dispatch markers.
+This earlier local research milestone investigated how ordinary recovery mechanisms interact with unresolved historical dispatch markers.
 
 The scoped relational recovery fence protects event claiming, authorization retry, and ordinary rescheduling.
 
@@ -148,7 +158,7 @@ The final evidence-sealing checkpoint verified committed artifact bytes and pare
 Independent verification remains pending.
 
 > [!IMPORTANT]
-> **RESEARCH PROTOTYPE — RELEASE BLOCKED**
+> **RESEARCH PROTOTYPE — NO PRODUCTION RELEASE**
 >
 > These results do not establish production readiness, complete durable containment, or independent security certification.
 
@@ -156,21 +166,7 @@ Independent verification remains pending.
 
 ## Engineering Methodology
 
-```mermaid
-flowchart TD
-    A[Investigate] --> B[Reproduce the Failure]
-    B --> C[Define Security Invariants]
-    C --> D[Failure-First Testing]
-    D --> E[Scoped Correction]
-    E --> F[Controlled Verification]
-    F --> G[Preserve Evidence]
-
-    classDef process fill:#183B61,stroke:#58A6FF,color:#FFFFFF
-    classDef verified fill:#164438,stroke:#3FB950,color:#FFFFFF
-
-    class A,B,C,D,E process
-    class F,G verified
-```
+> **Investigate → Reproduce the failure → Define invariants → Failure-first testing → Scoped correction → Controlled verification → Preserve evidence**
 
 My engineering workflow emphasizes:
 
@@ -189,39 +185,30 @@ Failed experiments are treated as valuable research evidence rather than discard
 
 ## Current Research Challenge
 
-### F1D — Independent Reconciliation
+### Native metadata validation and independently constrained execution
 
-**How can a system resolve an uncertain execution outcome without restoring execution authority to the component that attempted the original action?**
+**How can we establish that an execution boundary remains reliable when metadata, identity or other trusted assumptions fail?**
 
-An unresolved execution attempt is not permission to try again.
+The next engineering priority is native Windows T10 validation of the scoped metadata diagnostic using isolated fixtures. The published fixture plan is not a test result.
 
-Nor is it proof that an external action succeeded.
-
-The next research phase investigates how independent evidence and explicitly scoped authority can support safe uncertainty resolution.
-
-### Open Research Boundaries
-
-- [ ] Independent reconciliation
-- [ ] Durable denial admission
-- [ ] Acceptance-time provider authorization
-- [ ] Active integration of the verified migration candidate
-- [ ] Independent verification and reproduction
-- [ ] Production deployment readiness
+Independent reconciliation of uncertain external effects, revocation, tenant binding and provider acceptance remain important research questions. An unresolved execution attempt is neither permission to retry nor proof of success.
 
 ---
 
 ## Research Roadmap
 
-| Research Phase | Status |
-| :--- | :--- |
-| F1A — Authorization Propagation | Locally sealed |
-| F1B — Cancellation Containment | Locally sealed |
-| F1C — Relational Recovery Fence | Locally sealed |
-| F1D — Independent Reconciliation | Current research |
-| DQ-IV01 — Independent Verification | Preparation |
-| Production Deployment | Blocked |
+| Research phase | Status |
+| --- | --- |
+| DQ-D2-V2 scoped public evidence | Published pre-release |
+| Release integrity and research documentation | Available |
+| Native Windows T10 | NOT_RUN |
+| Independent synthetic replay runner | Planned |
+| Operational authorization and integration | Open |
+| Adversarial breach containment and data sovereignty (ABCDS) | Planned, not run |
+| Independent security assessment | Not established |
+| Production readiness | Not established |
 
-*Completed milestones refer to their explicitly tested and documented research scope.*
+See the [public research roadmap](https://github.com/abdalrahman-alakhras/digital-qareen-research/blob/31a8c448950255f4eacc8a72c4feaa740974e2a8/ROADMAP.md) for details. All milestones are limited to their documented evidence scope.
 
 ---
 
@@ -263,7 +250,7 @@ I welcome constructive criticism, independent verification, and research discuss
 
 I am particularly interested in independent reproduction of security claims and in understanding where existing evidence is insufficient.
 
-Technical review materials are being prepared for controlled disclosure.
+The scoped public research evidence is available for technical examination: [Digital Qareen Research](https://github.com/abdalrahman-alakhras/digital-qareen-research). Critical feedback on assumptions, integrity and reproducibility is welcome. Additional materials remain subject to separate disclosure review.
 
 I value evidence over assumptions and reproducibility over unsupported claims.
 
